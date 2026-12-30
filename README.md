@@ -226,21 +226,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Valkiria for Amazon Ads Agentic Access](https://apis.io/agentic-access/valkiria-pro/valkiria-pro-agentic-access/)
 
-#### JSON Schema (11)
+#### JSON Schema (55)
 
 The data models the API reads and writes.
 
+- [Address](https://apis.io/schemas/valkiria-pro/valkiria-pro-address/)
+- [AdminUser](https://apis.io/schemas/valkiria-pro/valkiria-pro-admin-user/)
 - [AiProviderConfig](https://apis.io/schemas/valkiria-pro/valkiria-pro-ai-provider-config/)
+- [ApiKey](https://apis.io/schemas/valkiria-pro/valkiria-pro-api-key/)
+- [AuthResponse](https://apis.io/schemas/valkiria-pro/valkiria-pro-auth-response/)
 - [Business](https://apis.io/schemas/valkiria-pro/valkiria-pro-business/)
 - [BusinessInput](https://apis.io/schemas/valkiria-pro/valkiria-pro-business-input/)
 - [Campaign](https://apis.io/schemas/valkiria-pro/valkiria-pro-campaign/)
+- [CartItem](https://apis.io/schemas/valkiria-pro/valkiria-pro-cart-item/)
+- [Category](https://apis.io/schemas/valkiria-pro/valkiria-pro-category/)
+- [Coupon](https://apis.io/schemas/valkiria-pro/valkiria-pro-coupon/)
+- [CrmLead](https://apis.io/schemas/valkiria-pro/valkiria-pro-crm-lead/)
+- [Customer](https://apis.io/schemas/valkiria-pro/valkiria-pro-customer/)
+- [DataResponse](https://apis.io/schemas/valkiria-pro/valkiria-pro-data-response/)
 - [ExternalConnectSession](https://apis.io/schemas/valkiria-pro/valkiria-pro-external-connect-session/)
-- [MetaLead](https://apis.io/schemas/valkiria-pro/valkiria-pro-meta-lead/)
-- [MetaLocalDraftSnapshot](https://apis.io/schemas/valkiria-pro/valkiria-pro-meta-local-draft-snapshot/)
-- [Notification](https://apis.io/schemas/valkiria-pro/valkiria-pro-notification/)
-- [Options](https://apis.io/schemas/valkiria-pro/valkiria-pro-options/)
-- [SandboxStats](https://apis.io/schemas/valkiria-pro/valkiria-pro-sandbox-stats/)
-- [SubscriptionPlan](https://apis.io/schemas/valkiria-pro/valkiria-pro-subscription-plan/)
+- [ExternalGenerationContext](https://apis.io/schemas/valkiria-pro/valkiria-pro-external-generation-context/)
+- [ExternalGenerationGrant](https://apis.io/schemas/valkiria-pro/valkiria-pro-external-generation-grant/)
+- [ExternalGenerationGrantInput](https://apis.io/schemas/valkiria-pro/valkiria-pro-external-generation-grant-input/)
+- [ExternalGenerationJob](https://apis.io/schemas/valkiria-pro/valkiria-pro-external-generation-job/)
+- [ExternalGenerationMutation](https://apis.io/schemas/valkiria-pro/valkiria-pro-external-generation-mutation/)
+- [ExternalGenerationRevoke](https://apis.io/schemas/valkiria-pro/valkiria-pro-external-generation-revoke/)
+- [ExternalPlanningContext](https://apis.io/schemas/valkiria-pro/valkiria-pro-external-planning-context/)
+- [ExternalPlanningGrant](https://apis.io/schemas/valkiria-pro/valkiria-pro-external-planning-grant/)
+- [ExternalPlanningGrantInput](https://apis.io/schemas/valkiria-pro/valkiria-pro-external-planning-grant-input/)
+- [ExternalPlanningRevoke](https://apis.io/schemas/valkiria-pro/valkiria-pro-external-planning-revoke/)
+- …and 30 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -308,23 +323,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 78.5** — exemplar · rubric 0.45.0 · scored 2026-12-30
+**Kin Score 74.3** — exemplar · rubric 0.45.0 · scored 2026-12-30
 
 | Facet | Score |
 |---|---|
 | Discoverability | 86.7 |
-| Contract quality | 70.0 |
-| Contract governance | 79.1 |
-| Operational transparency | 78.1 |
-| Developer ergonomics | 69.1 |
-| Access clarity | 71.9 |
+| Contract quality | 74.2 |
+| Contract governance | 35.6 |
+| Operational transparency | 81.0 |
+| Developer ergonomics | 64.5 |
+| Access clarity | 74.5 |
 
-**Agent readiness 64.2** — agent-native
+**Agent readiness 60.1** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
